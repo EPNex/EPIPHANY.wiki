@@ -7,14 +7,14 @@ Any attempts at spreading rumors such as listing dates, partnerships, will resul
 
 # **No Swearing**
 
-This is self-explanatory. We would like to keep the Telegram a civil discussion space for POA.
+This is self-explanatory. We would like to keep the Telegram a civil discussion space for EPIPHANY.
 No abusing/disrespect to other users
 We like to hear what the community thinks and we like to engage them in discussions. We will not tolerate any abuse or disrespect to other community members or admins in the telegram.
 
 # **No price speculation**
 
-Price speculation is frowned upon in this Telegram due to regulations. We also want people to discuss the technological aspects of POA and the various use cases. Price and trading discussions would not be beneficial to the community.
+Price speculation is frowned upon in this Telegram due to regulations. We also want people to discuss the technological aspects of EPIPHANY and the various use cases. Price and trading discussions would not be beneficial to the community.
 
 # **No spamming.**
 
-This is simple. Keep topics relevant to POA. Postings of multiple stickers and spamming will result in banning
+This is simple. Keep topics relevant to EPIPHANY. Postings of multiple stickers and spamming will result in banning
