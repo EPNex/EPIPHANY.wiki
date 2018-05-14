@@ -11,6 +11,9 @@ This is self-explanatory. We would like to keep the Telegram a civil discussion 
 No abusing/disrespect to other users
 We like to hear what the community thinks and we like to engage them in discussions. We will not tolerate any abuse or disrespect to other community members or admins in the telegram.
 
+# **Usernames Restrictions**
+Usernames with ICO links or any web page link will be restricted to 'read only'.
+
 # **No Price Speculation**
 
 Price speculation is frowned upon in this Telegram due to regulations. We also want people to discuss the technological aspects of EPIPHANY and the various use cases. Price and trading discussions would not be beneficial to the community.
