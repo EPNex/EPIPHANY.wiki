@@ -17,6 +17,6 @@ EPIPHANY Exchange will be online in August.
 EPIPHANY has license to operate as Money Transmitter in 7 states. NY, CA, WA, TX, NC, IL, AZ and MT. Users who pass the KYC and live in these states are able to trade EPN through EPIPHANY Exchange. Otherwise you should trade them offline or through another compliant Exchange platform.
 We are working to get license in all states as soon as possible.
 
-**Do you have Bounty Campaigns**
+# **Do you have Bounty Campaigns**
 Please open this link to participate in our Bounty Campaigns available.
 https://alpha.bounty0x.io/hosts/EPIPHANY
